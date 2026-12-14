@@ -12,7 +12,7 @@ def split_text(document):
     print(len(chunks)) 
 
     return chunks 
-
+ 
 loading = load_document() 
 result = split_text(loading)
 
